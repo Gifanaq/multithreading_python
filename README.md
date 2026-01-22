@@ -48,7 +48,9 @@ python main.py --config config.json
 "-s, --symmetry",int,Уровень радиальной симметрии,1
 
 --gamma,float,Значение гамма-коррекции,2.2
+
 Пример JSON-конфигурации
+```JSON
 {
   "size": {"width": 1920, "height": 1080},
   "iteration_count": 5000,
@@ -60,6 +62,7 @@ python main.py --config config.json
   "gamma_correction": true,
   "gamma": 2.2
 }
+```
 # 5. Алгоритм и математическая база 
 Процесс генерации строится на последовательном применении случайно выбранных функций к точке на плоскости:Аффинное преобразование: F(x, y) = (ax + by + c, dx + ey + f)
 Нелинейная вариация: Применение функций типа sinusoidal, spherical или swirl.
