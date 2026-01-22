@@ -1,0 +1,21 @@
+{
+  "size": {
+    "width": 1200,
+    "height": 800
+  },
+  "iteration_count": 50000,
+  "output_path": "my_fractal.png",
+  "threads": 2,
+  "seed": 42,
+  "functions": [
+    {"name": "swirl", "weight": 1.0},
+    {"name": "horseshoe", "weight": 0.8}
+  ],
+  "affine_params": [
+    {"a": 0.5, "b": 0.1, "c": 0.0, "d": -0.1, "e": 0.5, "f": 0.0},
+    {"a": 0.4, "b": -0.2, "c": 0.1, "d": 0.2, "e": 0.4, "f": -0.1}
+  ],
+  "gamma_correction": true,
+  "gamma": 2.2,
+  "symmetry_level": 2
+}

@@ -1,0 +1,32 @@
+{
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "iteration_count": 5000000,
+  "output_path": "fantastic_flame_from_json.png", 
+  "threads": 1,
+  "seed": 123456789,
+  
+  "gamma_correction": true,
+  "gamma": 2.2,
+  
+  "functions": [
+    {
+      "name": "sinusoidal",
+      "weight": 1.0
+    },
+    {
+      "name": "spherical",
+      "weight": 0.5
+    },
+    {
+      "name": "swirl",
+      "weight": 0.8
+    },
+    {
+      "name": "polar",
+      "weight": 0.2
+    }
+  ]
+}
