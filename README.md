@@ -87,7 +87,7 @@ pytest
 # 7. Лицензия
 Проект распространяется под лицензией MIT. Подробности в файле LICENSE.
 
-# 9. Полезные ссылки
+# 8. Полезные ссылки
 [The Fractal Flame Algorithm](https://flam3.com/flame_draves.pdf)
 
 [Chaos Game - Wikipedia](https://en.wikipedia.org/wiki/Chaos_game)
